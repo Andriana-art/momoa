@@ -523,7 +523,7 @@ button {
   }
 
   .footer-social a:focus-visible {
-    outline-color: Highlight;
+    outline-color: CanvasText;
   }
 
   .menu-icon-close {
