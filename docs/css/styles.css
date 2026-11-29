@@ -518,19 +518,17 @@ button {
 
 @media (forced-colors: active) {
   .footer-social a {
+    forced-color-adjust: none;
     border: 1px solid ButtonText;
   }
-}
 
-@media (forced-colors: active) and (prefers-color-scheme: light) {
-  .menu-icon-close {
-    filter: invert(1);
+  .footer-social a:focus-visible {
+    outline-color: Highlight;
   }
-}
 
-@media (forced-colors: active) and (prefers-color-scheme: dark) {
-  .footer-social img {
-    filter: invert(1);
+  .menu-icon-close {
+    forced-color-adjust: none;
+    background-color: var(--ink);
   }
 }
 
