@@ -70,17 +70,17 @@
           <p id="form-instructions" class="form-note">All fields are required.</p>
           <div class="form-field">
             <label for="lastName">Last name</label>
-            <p id="lastName-error" class="field-error" tabindex="-1" hidden>Error: Enter your last name.</p>
+            <div id="lastName-error" class="field-error" role="note" tabindex="-1" hidden>Error: Enter your last name.</div>
             <input id="lastName" type="text" autocomplete="family-name" required>
           </div>
           <div class="form-field">
             <label for="firstName">First name</label>
-            <p id="firstName-error" class="field-error" tabindex="-1" hidden>Error: Enter your first name.</p>
+            <div id="firstName-error" class="field-error" role="note" tabindex="-1" hidden>Error: Enter your first name.</div>
             <input id="firstName" type="text" autocomplete="given-name" required>
           </div>
           <div class="form-field">
             <label for="email">Email address</label>
-            <p id="email-error" class="field-error" tabindex="-1" hidden>Error: Enter an address such as name@example.com.</p>
+            <div id="email-error" class="field-error" role="note" tabindex="-1" hidden>Error: Enter an address such as name@example.com.</div>
             <input id="email" type="email" autocomplete="email" required>
           </div>
           <button type="submit" class="button button--primary">Submit</button>

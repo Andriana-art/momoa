@@ -447,7 +447,7 @@ function signup(page) {
           <p id="form-instructions" class="form-note">${escape(copy.formNote)}</p>
           ${fields.map(([name, type, autocomplete]) => `<div class="form-field">
             <label for="${name}">${escape(copy.fields[name])}</label>
-            <p id="${name}-error" class="field-error" tabindex="-1" hidden>${escape(copy.errors[name])}</p>
+            <div id="${name}-error" class="field-error" role="note" tabindex="-1" hidden>${escape(copy.errors[name])}</div>
             <input id="${name}" type="${type}" autocomplete="${autocomplete}" required>
           </div>`).join("\n          ")}
           <button type="submit" class="button button--primary">${escape(copy.submit)}</button>
