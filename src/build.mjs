@@ -445,11 +445,10 @@ function signup(page) {
         <form class="signup-form" aria-labelledby="signup-form-title" aria-describedby="form-instructions demo-note" novalidate inert>
           <h2 id="signup-form-title">${escape(copy.formTitle)}</h2>
           <p id="form-instructions" class="form-note">${escape(copy.formNote)}</p>
-          <p id="signup-error-announcement" class="visually-hidden" role="alert" aria-atomic="true"></p>
           ${fields.map(([name, type, autocomplete]) => `<div class="form-field">
             <label for="${name}">${escape(copy.fields[name])}</label>
+            <p id="${name}-error" class="field-error" tabindex="-1" hidden>${escape(copy.errors[name])}</p>
             <input id="${name}" type="${type}" autocomplete="${autocomplete}" required>
-            <p id="${name}-error" class="field-error" hidden>${escape(copy.errors[name])}</p>
           </div>`).join("\n          ")}
           <button type="submit" class="button button--primary">${escape(copy.submit)}</button>
           <p id="demo-note" class="form-note">${escape(copy.demoNote)}</p>

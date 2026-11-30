@@ -67,7 +67,6 @@ const form = document.querySelector(".signup-form");
 if (form) {
   const fields = [...form.querySelectorAll("input")];
   const confirmation = document.querySelector(".signup-confirmation");
-  const errorAnnouncement = document.getElementById("signup-error-announcement");
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   function showFieldError(field, invalid) {
@@ -91,25 +90,23 @@ if (form) {
     const field = event.target;
     if (fields.includes(field) && field.hasAttribute("aria-invalid") && isValid(field)) {
       showFieldError(field, false);
-      if (errorAnnouncement) errorAnnouncement.textContent = "";
     }
   });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (errorAnnouncement) errorAnnouncement.textContent = "";
-    const invalid = fields.filter((field) => {
-      const valid = isValid(field);
-      showFieldError(field, !valid);
-      return !valid;
-    });
-    if (invalid.length) {
-      const firstInvalid = invalid[0];
-      if (firstInvalid === document.activeElement && errorAnnouncement) {
-        errorAnnouncement.textContent = document.getElementById(firstInvalid.id + "-error").textContent;
-      } else {
-        firstInvalid.focus();
-      }
+    const invalid = fields.filter((field) => !isValid(field));
+    const [firstInvalid] = invalid;
+    const alreadyFocused = firstInvalid === document.activeElement;
+    if (alreadyFocused) {
+      // Rendre l’erreur lisible, puis laisser Tab revenir au champ associé.
+      const message = document.getElementById(firstInvalid.id + "-error");
+      message.hidden = false;
+      message.focus();
+    }
+    fields.forEach((field) => showFieldError(field, invalid.includes(field)));
+    if (firstInvalid) {
+      if (!alreadyFocused) firstInvalid.focus();
       return;
     }
     form.reset();

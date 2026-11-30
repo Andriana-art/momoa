@@ -11,10 +11,10 @@
   <link rel="alternate" hreflang="en" href="https://andriana-art.github.io/momoa/en/sign-up/">
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://andriana-art.github.io/momoa/inscription/","inLanguage":"fr","@type":"WebPage","name":"Les nouvelles de MOMOA","description":"Formulaire de démonstration : aucune donnée envoyée ou enregistrée."}</script>
   <link rel="icon" href="../assets/images/emblem.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../css/styles.css?v=f0d6e963ac1b">
+  <link rel="stylesheet" href="../css/styles.css?v=bbdc6f1b85a9">
   <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/dm-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../js/site.js?v=14a7435301a3" as="script">
+  <link rel="preload" href="../js/site.js?v=83e64c1e45d1" as="script">
 </head>
 <body class="page-signup">
   <a class="skip-link" href="#main-content">Aller au contenu</a>
@@ -68,21 +68,20 @@
         <form class="signup-form" aria-labelledby="signup-form-title" aria-describedby="form-instructions demo-note" novalidate inert>
           <h2 id="signup-form-title">Formulaire de démonstration</h2>
           <p id="form-instructions" class="form-note">Tous les champs sont obligatoires.</p>
-          <p id="signup-error-announcement" class="visually-hidden" role="alert" aria-atomic="true"></p>
           <div class="form-field">
             <label for="lastName">Nom</label>
+            <p id="lastName-error" class="field-error" tabindex="-1" hidden>Erreur : Renseignez votre nom.</p>
             <input id="lastName" type="text" autocomplete="family-name" required>
-            <p id="lastName-error" class="field-error" hidden>Erreur : Renseignez votre nom.</p>
           </div>
           <div class="form-field">
             <label for="firstName">Prénom</label>
+            <p id="firstName-error" class="field-error" tabindex="-1" hidden>Erreur : Renseignez votre prénom.</p>
             <input id="firstName" type="text" autocomplete="given-name" required>
-            <p id="firstName-error" class="field-error" hidden>Erreur : Renseignez votre prénom.</p>
           </div>
           <div class="form-field">
             <label for="email">Adresse électronique</label>
+            <p id="email-error" class="field-error" tabindex="-1" hidden>Erreur : Saisissez une adresse au format nom@exemple.fr.</p>
             <input id="email" type="email" autocomplete="email" required>
-            <p id="email-error" class="field-error" hidden>Erreur : Saisissez une adresse au format nom@exemple.fr.</p>
           </div>
           <button type="submit" class="button button--primary">Envoyer</button>
           <p id="demo-note" class="form-note">Formulaire de démonstration : aucune donnée envoyée ou enregistrée.</p>
@@ -139,6 +138,6 @@
       <p class="footer-copyright">© MOMOA 2026</p>
     </div>
   </footer>
-  <script src="../js/site.js?v=14a7435301a3" defer></script>
+  <script src="../js/site.js?v=83e64c1e45d1" defer></script>
 </body>
 </html>
