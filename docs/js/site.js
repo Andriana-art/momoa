@@ -25,6 +25,23 @@ function setMenu(open, returnFocus = true) {
   }
 }
 
+function closeMenuAndPreserveFocus(replacement) {
+  const activeElement = document.activeElement;
+  const previousFocus = activeElement && activeElement !== document.body ? activeElement : lastFocusedElement;
+  const replaceFocus = previousFocus === menuButton || mobileMenu.contains(previousFocus);
+  const menuWasOpen = !mobileMenu.hidden;
+
+  if (menuWasOpen) setMenu(false, false);
+  if (replaceFocus) {
+    replacement.focus();
+  } else if (menuWasOpen && activeElement && activeElement !== document.body && document.activeElement === activeElement) {
+    const { top, bottom } = activeElement.getBoundingClientRect();
+    if (top < 0 || bottom > window.innerHeight) {
+      activeElement.scrollIntoView({ block: "center", inline: "nearest" });
+    }
+  }
+}
+
 menuButton.addEventListener("click", () => setMenu(mobileMenu.hidden));
 closeButton.addEventListener("click", () => setMenu(false));
 document.addEventListener("keydown", (event) => {
@@ -35,21 +52,22 @@ document.addEventListener("keydown", (event) => {
 desktopLayout.addEventListener("change", (event) => {
   // Restituer le focus lorsque le contrôle actif disparaît de la navigation.
   if (event.matches) {
-    const restoreFocus = lastFocusedElement === menuButton || mobileMenu.contains(lastFocusedElement);
-    if (!mobileMenu.hidden) setMenu(false, false);
-    if (restoreFocus) desktopNav.querySelector("a").focus({ preventScroll: true });
+    closeMenuAndPreserveFocus(desktopNav.querySelector("a"));
   } else if (desktopNav.contains(lastFocusedElement)) {
-    menuButton.focus({ preventScroll: true });
+    menuButton.focus();
   }
 });
 window.addEventListener("pageshow", (event) => {
-  if (event.persisted && !mobileMenu.hidden) setMenu(false, false);
+  if (event.persisted && !mobileMenu.hidden) {
+    closeMenuAndPreserveFocus(desktopLayout.matches ? desktopNav.querySelector("a") : menuButton);
+  }
 });
 
 const form = document.querySelector(".signup-form");
 if (form) {
   const fields = [...form.querySelectorAll("input")];
   const confirmation = document.querySelector(".signup-confirmation");
+  const errorAnnouncement = document.getElementById("signup-error-announcement");
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   function showFieldError(field, invalid) {
@@ -73,18 +91,25 @@ if (form) {
     const field = event.target;
     if (fields.includes(field) && field.hasAttribute("aria-invalid") && isValid(field)) {
       showFieldError(field, false);
+      if (errorAnnouncement) errorAnnouncement.textContent = "";
     }
   });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+    if (errorAnnouncement) errorAnnouncement.textContent = "";
     const invalid = fields.filter((field) => {
       const valid = isValid(field);
       showFieldError(field, !valid);
       return !valid;
     });
     if (invalid.length) {
-      invalid[0].focus();
+      const firstInvalid = invalid[0];
+      if (firstInvalid === document.activeElement && errorAnnouncement) {
+        errorAnnouncement.textContent = document.getElementById(firstInvalid.id + "-error").textContent;
+      } else {
+        firstInvalid.focus();
+      }
       return;
     }
     form.reset();
@@ -106,6 +131,8 @@ if (form) {
 }
 
 // Garder la navigation native disponible tant que le script ne l’a pas remplacée.
-const restoreNavigationFocus = !desktopLayout.matches && desktopNav.contains(document.activeElement);
+const initialFocus = document.activeElement;
+const restoreNavigationFocus = !desktopLayout.matches &&
+  (desktopNav.contains(initialFocus) || initialFocus?.matches(".mobile-nav-fallback"));
 document.documentElement.classList.add("js");
 if (restoreNavigationFocus) menuButton.focus({ preventScroll: true });

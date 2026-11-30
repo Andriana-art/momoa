@@ -11,10 +11,10 @@
   <link rel="alternate" hreflang="en" href="https://andriana-art.github.io/momoa/en/sign-up/">
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://andriana-art.github.io/momoa/en/sign-up/","inLanguage":"en","@type":"WebPage","name":"News from MOMOA","description":"Demo form: no data is sent or stored."}</script>
   <link rel="icon" href="../../assets/images/emblem.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../css/styles.css?v=a39c6179162c">
+  <link rel="stylesheet" href="../../css/styles.css?v=f0d6e963ac1b">
   <link rel="preload" href="../../assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../assets/fonts/dm-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../../js/site.js?v=6ee37ac721a4" as="script">
+  <link rel="preload" href="../../js/site.js?v=14a7435301a3" as="script">
 </head>
 <body class="page-signup">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -35,6 +35,9 @@
           <span class="language-divider" aria-hidden="true">/</span>
           <span lang="en" aria-current="true" title="English">EN</span>
         </div>
+        <a class="mobile-nav-fallback" href="#footer-navigation" aria-label="Go to navigation links">
+          <img class="menu-icon-open" src="../../assets/images/menu-open.svg" alt="" decoding="async">
+        </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close the menu">
           <img class="menu-icon-open" src="../../assets/images/menu-open.svg" alt="" decoding="async">
           <img class="menu-icon-close" src="../../assets/images/menu-close.svg" alt="" decoding="async">
@@ -65,6 +68,7 @@
         <form class="signup-form" aria-labelledby="signup-form-title" aria-describedby="form-instructions demo-note" novalidate inert>
           <h2 id="signup-form-title">Demonstration form</h2>
           <p id="form-instructions" class="form-note">All fields are required.</p>
+          <p id="signup-error-announcement" class="visually-hidden" role="alert" aria-atomic="true"></p>
           <div class="form-field">
             <label for="lastName">Last name</label>
             <input id="lastName" type="text" autocomplete="family-name" required>
@@ -105,7 +109,7 @@
       <div class="footer-grid">
         <a class="brand" href="../" aria-label="MOMOA — Home"><img src="../../assets/images/emblem.svg" alt="" width="26" height="48" decoding="async"><span>momoa</span></a>
         <div class="footer-navigation">
-          <nav aria-label="Useful links">
+          <nav id="footer-navigation" tabindex="-1" aria-label="Useful links">
             <ul class="footer-links">
         <li><a href="../">Home</a></li>
         <li><a href="../gallery/">The gallery</a></li>
@@ -116,10 +120,11 @@
           </nav>
           <div class="footer-contact-group">
             <h2 id="footer-contact-title">Contact</h2>
+            <p class="footer-contact-note">Fictional contact details for the project</p>
             <address class="footer-contact">
-              <span>1 rue de Paris 06100</span>
-              <a href="mailto:dedal@gmail.com">dedal@gmail.com</a>
-              <a href="tel:+33163458556">01.63.45.85.56</a>
+              <span>1, rue des Muses</span>
+              <span>contact@momoa.invalid</span>
+              <span>01 99 00 00 00</span>
             </address>
           </div>
         </div>
@@ -134,6 +139,6 @@
       <p class="footer-copyright">© MOMOA 2026</p>
     </div>
   </footer>
-  <script src="../../js/site.js?v=6ee37ac721a4" defer></script>
+  <script src="../../js/site.js?v=14a7435301a3" defer></script>
 </body>
 </html>

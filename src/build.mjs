@@ -132,6 +132,7 @@ function navigation(page, className, { includeFaq = false } = {}) {
 
 function header(page) {
   const copy = languages[page.lang];
+  const fallbackLabel = page.lang === "fr" ? "Aller aux liens de navigation" : "Go to navigation links";
   const controls = ["fr", "en"].map((lang) => {
     const label = lang === "fr" ? "Français" : "English";
     const abbreviation = lang.toUpperCase();
@@ -153,6 +154,9 @@ function header(page) {
           <span class="language-divider" aria-hidden="true">/</span>
           ${controls[1]}
         </div>
+        <a class="mobile-nav-fallback" href="#footer-navigation" aria-label="${escape(fallbackLabel)}">
+          <img class="menu-icon-open" src="${assetLink(page, "menu-open.svg")}" alt="" decoding="async">
+        </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="${escape(copy.menuOpen)}" data-open-label="${escape(copy.menuOpen)}" data-close-label="${escape(copy.menuClose)}">
           <img class="menu-icon-open" src="${assetLink(page, "menu-open.svg")}" alt="" decoding="async">
           <img class="menu-icon-close" src="${assetLink(page, "menu-close.svg")}" alt="" decoding="async">
@@ -176,15 +180,16 @@ function footer(page) {
       <div class="footer-grid">
         ${brand(page)}
         <div class="footer-navigation">
-          <nav aria-label="${escape(copy.footerNav)}">
+          <nav id="footer-navigation" tabindex="-1" aria-label="${escape(copy.footerNav)}">
             ${navigation(page, "footer-links", { includeFaq: true })}
           </nav>
           <div class="footer-contact-group">
             <h2 id="footer-contact-title">Contact</h2>
+            <p class="footer-contact-note">${escape(copy.footerContactNote)}</p>
             <address class="footer-contact">
-              <span>1 rue de Paris 06100</span>
-              <a href="mailto:dedal@gmail.com">dedal@gmail.com</a>
-              <a href="tel:+33163458556">01.63.45.85.56</a>
+              <span>1, rue des Muses</span>
+              <span>contact@momoa.invalid</span>
+              <span>01 99 00 00 00</span>
             </address>
           </div>
         </div>
@@ -440,6 +445,7 @@ function signup(page) {
         <form class="signup-form" aria-labelledby="signup-form-title" aria-describedby="form-instructions demo-note" novalidate inert>
           <h2 id="signup-form-title">${escape(copy.formTitle)}</h2>
           <p id="form-instructions" class="form-note">${escape(copy.formNote)}</p>
+          <p id="signup-error-announcement" class="visually-hidden" role="alert" aria-atomic="true"></p>
           ${fields.map(([name, type, autocomplete]) => `<div class="form-field">
             <label for="${name}">${escape(copy.fields[name])}</label>
             <input id="${name}" type="${type}" autocomplete="${autocomplete}" required>

@@ -51,6 +51,7 @@ export const languages = {
     "menuLabel": "Menu",
     "mainNav": "Navigation principale",
     "footerNav": "Liens utiles",
+    "footerContactNote": "Coordonnées fictives du projet",
     "footerSocial": "Réseaux sociaux",
     "languageLabel": "Langue",
     "footerCopy": "© MOMOA 2026",
@@ -104,7 +105,7 @@ export const languages = {
         {
           "id": "inscription",
           "question": "Comment s’inscrire ?",
-          "answer": "Directement sur notre page Inscription ! Il vous suffit de renseigner votre nom et votre adresse e-mail.",
+          "answer": "Sur la page Inscription, renseignez votre nom, votre prénom et votre adresse électronique.",
           "note": "Note : ce site est une démonstration universitaire ; le formulaire est fictif et aucune donnée n’est conservée.",
           "action": {
             "label": "S’inscrire",
@@ -133,14 +134,14 @@ export const languages = {
       "historyAuthor": "Paul Dechewsky, responsable de la galerie",
       "historyNote": "MOMOA est une galerie fictive conçue dans le cadre d’un projet universitaire.",
       "expositionsTitle": "Expositions",
-      "expositionsBody": "Vous préparez une exposition ? La galerie vous accompagne dans votre projet.",
+      "expositionsBody": "Comparez des œuvres de la collection pour imaginer un thème d’exposition.",
       "expositionsCredit": "Photo : Montserrat Mondragón / Pexels",
       "visitsTitle": "Observer les œuvres",
       "visitsBody": "Des présentations commentées pour comprendre l’histoire des œuvres et les détails à observer.",
       "visitsCredit": "Photo : Efrem Efre / Pexels",
       "contactTitle": "Besoin d’informations ?",
       "contactLines": [
-        "Paris · Galerie fictive"
+        "Galerie fictive"
       ],
       "contactCta": "Consulter les questions fréquentes",
       "newsTitle": "L’actualité de MOMOA",
@@ -238,6 +239,7 @@ export const languages = {
     "menuLabel": "Menu",
     "mainNav": "Main navigation",
     "footerNav": "Useful links",
+    "footerContactNote": "Fictional contact details for the project",
     "footerSocial": "Social media",
     "languageLabel": "Language",
     "footerCopy": "© MOMOA 2026",
@@ -291,7 +293,7 @@ export const languages = {
         {
           "id": "sign-up",
           "question": "How do I sign up?",
-          "answer": "Simply head to our Sign Up page and enter your name and email.",
+          "answer": "On the Sign up page, enter your last name, first name, and email address.",
           "note": "Note: As this is an academic project, the form is for demonstration purposes only and no data is stored.",
           "action": {
             "label": "Sign up",
@@ -320,14 +322,14 @@ export const languages = {
       "historyAuthor": "Paul Dechewsky, gallery manager",
       "historyNote": "MOMOA is a fictional gallery created as part of a university project.",
       "expositionsTitle": "Exhibitions",
-      "expositionsBody": "Planning an exhibition? The gallery can help you develop your project.",
+      "expositionsBody": "Compare works from the collection to imagine a theme for an exhibition.",
       "expositionsCredit": "Photo: Montserrat Mondragón / Pexels",
       "visitsTitle": "Looking at sculpture",
       "visitsBody": "Guided presentations explore the history of the works and the details to look for.",
       "visitsCredit": "Photo: Efrem Efre / Pexels",
       "contactTitle": "Need more information?",
       "contactLines": [
-        "Paris · Fictional gallery"
+        "Fictional gallery"
       ],
       "contactCta": "Read the frequently asked questions",
       "newsTitle": "News from MOMOA",
@@ -396,7 +398,7 @@ export const artworks = [
         "heading": "Les plis du marbre dessinent le vent",
         "metaDescription": "La Victoire de Samothrace représente Niké sur la proue d’un navire. La notice MOMOA explique comment les plis du marbre de Paros donnent l’impression du vent.",
         "body": "Dans la Victoire de Samothrace, Niké, déesse de la victoire, se pose sur la proue d’un navire. Le vêtement plaqué contre son corps et les plis soulevés donnent l’impression du vent. Découverte à Samothrace en 1863, cette sculpture grecque date de 200–175 av. J.-C. La figure est en marbre de Paros, le navire en marbre de Lartos. L’aile droite a été reconstituée en plâtre.",
-        "references": "Grèce, époque hellénistique · 200–175 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · inv. Ma 2369",
+        "references": "Grèce, époque hellénistique · 200–175 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · n° de catalogue Ma 2369",
         "sourceLabel": "Notice : musée du Louvre →",
         "sourceHref": "https://collections.louvre.fr/ark:/53355/cl010252531",
         "creditLine": "Photo : Marie-Lan Nguyen / Wikimedia Commons · domaine public · fond modifié",
@@ -406,7 +408,7 @@ export const artworks = [
         "heading": "Wind takes shape in the folds of marble",
         "metaDescription": "The Winged Victory of Samothrace shows Nike on a ship’s prow. Its lifted folds suggest the force of the wind. The right wing is a plaster reconstruction.",
         "body": "The Winged Victory of Samothrace depicts Nike, goddess of victory, alighting on a ship’s prow. Fabric clings to her body while the lifted folds suggest the force of the wind. Discovered on Samothrace in 1863, this Greek sculpture dates to 200–175 BCE. The figure is carved in Parian marble; the ship is Lartos marble. The right wing is a plaster reconstruction.",
-        "references": "Greece, Hellenistic period · 200–175 BCE · Parian marble · Musée du Louvre, Paris · inv. Ma 2369",
+        "references": "Greece, Hellenistic period · 200–175 BCE · Parian marble · Musée du Louvre, Paris · catalogue no. Ma 2369",
         "sourceLabel": "Record: Musée du Louvre →",
         "sourceHref": "https://collections.louvre.fr/en/ark:/53355/cl010252531",
         "creditLine": "Photo: Marie-Lan Nguyen / Wikimedia Commons · public domain · background edited",
@@ -486,7 +488,7 @@ export const artworks = [
         "heading": "Un buste nu, un drapé noué aux hanches",
         "metaDescription": "Découverte à Mélos en 1820, la Vénus de Milo est taillée dans le marbre de Paros. La notice MOMOA revient sur son drapé et l’identité incertaine de la déesse.",
         "body": "La Vénus de Milo, sculpture grecque découverte sur l’île de Mélos en 1820, montre une déesse au buste nu, le bas du corps enveloppé d’un drapé. Deux blocs de marbre de Paros s’assemblent au niveau des hanches. Généralement reconnue comme Aphrodite, elle pourrait aussi représenter Amphitrite. La disparition des bras et des attributs empêche de trancher avec certitude.",
-        "references": "Grèce, époque hellénistique · 150–125 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · inv. Ma 399",
+        "references": "Grèce, époque hellénistique · 150–125 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · n° de catalogue Ma 399",
         "sourceLabel": "Notice : musée du Louvre →",
         "sourceHref": "https://collections.louvre.fr/ark:/53355/cl010277627",
         "creditLine": "Photo : Stephanie Klepacki / Unsplash"
@@ -495,7 +497,7 @@ export const artworks = [
         "heading": "A bare torso above drapery gathered at the hips",
         "metaDescription": "Found on Melos in 1820, the Venus de Milo is carved in Parian marble. MOMOA’s notice looks at her drapery and why the goddess’s identity is still uncertain.",
         "body": "The Venus de Milo, a Greek sculpture discovered on the island of Melos in 1820, depicts a goddess with a bare torso and drapery around her lower body. Two blocks of Parian marble meet at the hips. Usually identified as Aphrodite, she may instead represent Amphitrite. The missing arms and attributes leave her identity uncertain.",
-        "references": "Greece, Hellenistic period · 150–125 BCE · Parian marble · Musée du Louvre, Paris · inv. Ma 399",
+        "references": "Greece, Hellenistic period · 150–125 BCE · Parian marble · Musée du Louvre, Paris · catalogue no. Ma 399",
         "sourceLabel": "Record: Musée du Louvre →",
         "sourceHref": "https://collections.louvre.fr/en/ark:/53355/cl010277627",
         "creditLine": "Photo: Stephanie Klepacki / Unsplash"

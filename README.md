@@ -13,10 +13,10 @@ Le formulaire est une démonstration : aucune inscription n’est créée et auc
 Depuis le dossier du projet, lancer :
 
 ```bash
-python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
+python3 src/preview.py
 ```
 
-Sous Windows, remplacer `python3` par `py`. Ouvrir ensuite [localhost:8000](http://localhost:8000/).
+Sous Windows, remplacer `python3` par `py`. Ouvrir ensuite [localhost:8000/momoa/](http://localhost:8000/momoa/).
 
 ## Fichiers
 
