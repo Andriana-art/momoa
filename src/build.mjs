@@ -187,7 +187,7 @@ function footer(page) {
             <h2 id="footer-contact-title">Contact</h2>
             <p class="footer-contact-note">${escape(copy.footerContactNote)}</p>
             <address class="footer-contact">
-              <span>1, rue des Muses</span>
+              <span>1, rue des Muses<br>00000 Ville-des-Muses</span>
               <span>contact@momoa.invalid</span>
               <span>01 99 00 00 00</span>
             </address>
@@ -320,7 +320,7 @@ function gallery(page) {
         <h1 id="gallery-title">${copy.introTitle.map((line) => `<span>${escape(line)}</span>`).join(" ")}</h1>
         <p>${escape(copy.introBody)}</p>
       </div>
-      ${portrait(page, ["gallery-portrait.webp", "gallery-portrait-mobile.webp"], prometheus.title[page.lang], [560, 620, 342, 440], "gallery-portrait", { priority: true })}
+      ${portrait(page, ["gallery-portrait.webp", "gallery-portrait-mobile.webp"], prometheus.notices[page.lang].imageAlt, [560, 620, 342, 440], "gallery-portrait", { priority: true })}
     </section>
     <section class="gallery-history" aria-labelledby="history-title">
       <div class="container">
@@ -388,7 +388,7 @@ function notice(page) {
           ${buttonLink(page, copy.routes.collection, copy.collection.back, "outline", "notice-back")}
           <h1>${escape(artwork.title[lang])}</h1>
         </div>
-        ${portrait(page, [noticeImage(page, "desktop"), noticeImage(page, "mobile")], artwork.title[lang], [960, 1200, 513, 675], "notice-photo")}
+        ${portrait(page, [noticeImage(page, "desktop"), noticeImage(page, "mobile")], item.imageAlt, [960, 1200, 513, 675], "notice-photo")}
         <div class="notice-text">
           <h2>${escape(item.heading)}</h2>
           <p class="notice-body">${escape(item.body)}</p>
@@ -460,7 +460,7 @@ function signup(page) {
         </section>
       </div>
       <aside class="signup-about">
-        ${portrait(page, [`${imageName}-desktop.webp`, `${imageName}-mobile.webp`], artworks[0].title[page.lang], [936, 620, 513, 340], "signup-photo")}
+        ${portrait(page, [`${imageName}-desktop.webp`, `${imageName}-mobile.webp`], artworks[0].notices[page.lang].imageAlt, [936, 620, 513, 340], "signup-photo")}
         <h2>${escape(copy.aboutTitle)}</h2>
         <p>${escape(copy.aboutBody)}</p>
         ${buttonLink(page, routes.gallery, copy.aboutCta, "outline")}
@@ -569,6 +569,9 @@ function heroPreloads(page) {
 function documentFor(page) {
   const copy = languages[page.lang];
   const title = page.name === "home" ? copy.htmlTitle : `${page.artwork?.title[page.lang] ?? copy.title[page.name]} — MOMOA`;
+  if ([...title].length > 70) {
+    throw new Error(`Invalid title for ${page.route}: expected at most 70 characters.`);
+  }
   const description = page.artwork ? page.artwork.notices[page.lang].metaDescription : copy.descriptions[page.name];
   const descriptionLength = typeof description === "string" ? [...description].length : 0;
   if (descriptionLength < 132 || descriptionLength > 160 || description !== description.trim()) {
@@ -611,6 +614,32 @@ function documentFor(page) {
 `;
 }
 
+function errorDocument() {
+  const projectPath = new URL(siteUrl).pathname;
+  return `<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="La page demandée sur MOMOA est introuvable. Retrouvez la galerie et sa collection de sculptures grecques depuis les accueils français ou anglais.">
+  <meta name="robots" content="noindex">
+  <title>Page introuvable — MOMOA</title>
+  <link rel="stylesheet" href="${projectPath}${stylesheetPath}?v=${stylesheetVersion}">
+</head>
+<body class="page-error">
+  <main>
+    <h1>404 <span>Page introuvable</span></h1>
+    <a href="${projectPath}">Accueil en français</a>
+    <div lang="en">
+      <p>Page not found.</p>
+      <a href="${projectPath}en/">Home in English</a>
+    </div>
+  </main>
+</body>
+</html>
+`;
+}
+
 const pages = Object.keys(languages).flatMap((lang) => [
   ...Object.keys(languages[lang].routes).map((name) => pageFor(lang, name)),
   ...artworks.map((artwork) => pageFor(lang, "notice", artwork)),
@@ -622,5 +651,6 @@ for (const { page, html } of documents) {
   await mkdir(directory, { recursive: true });
   await writeFile(`${directory}index.html`, html);
 }
+await writeFile(new URL("404.html", outputDirectory), errorDocument());
 await writeFile(new URL(".nojekyll", outputDirectory), "");
 console.log(`Generated ${pages.length} pages in docs/.`);

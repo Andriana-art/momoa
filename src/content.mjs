@@ -12,7 +12,7 @@ export const languages = {
     "artworkNav": "Navigation entre les œuvres",
     "bustAlt": "Buste de marbre sur un socle de pierre",
     "signupUnavailable": "Activez JavaScript pour essayer le formulaire de démonstration.",
-    "galleryExhibitionAlt": "Détail du groupe de Prométhée et des Océanides",
+    "galleryExhibitionAlt": "Tête de Prométhée rejetée en arrière, près d’une aile sculptée",
     "title": {
       "gallery": "La galerie",
       "collection": "Collection de sculptures grecques",
@@ -148,7 +148,7 @@ export const languages = {
       "newsBody": "Pour suivre les expositions et les œuvres présentées.",
       "newsCta": "S’inscrire",
       "storyCta": "Découvrir la galerie",
-      "storyFrameLabel": "Caryatides"
+      "storyFrameLabel": "Caryatides soutenant le toit d’un portique"
     },
     "collection": {
       "title": "Explorez la collection MOMOA",
@@ -200,7 +200,7 @@ export const languages = {
     "artworkNav": "Navigate between artworks",
     "bustAlt": "Marble bust on a stone plinth",
     "signupUnavailable": "Enable JavaScript to try the demonstration form.",
-    "galleryExhibitionAlt": "Detail of the Prometheus and Oceanids sculpture group",
+    "galleryExhibitionAlt": "Prometheus tilting his head back beside a sculpted wing",
     "title": {
       "gallery": "The gallery",
       "collection": "Greek sculpture collection",
@@ -336,7 +336,7 @@ export const languages = {
       "newsBody": "Follow the exhibitions and featured works.",
       "newsCta": "Sign up",
       "storyCta": "Discover the gallery",
-      "storyFrameLabel": "Caryatids"
+      "storyFrameLabel": "Caryatids supporting the roof of a porch"
     },
     "collection": {
       "title": "Explore the MOMOA collection",
@@ -396,6 +396,7 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "Les plis du marbre dessinent le vent",
+        "imageAlt": "Victoire de Samothrace vue de profil, une aile déployée et les plis du vêtement soulevés",
         "metaDescription": "La Victoire de Samothrace représente Niké sur la proue d’un navire. La notice MOMOA explique comment les plis du marbre de Paros donnent l’impression du vent.",
         "body": "Dans la Victoire de Samothrace, Niké, déesse de la victoire, se pose sur la proue d’un navire. Le vêtement plaqué contre son corps et les plis soulevés donnent l’impression du vent. Découverte à Samothrace en 1863, cette sculpture grecque date de 200–175 av. J.-C. La figure est en marbre de Paros, le navire en marbre de Lartos. L’aile droite a été reconstituée en plâtre.",
         "references": "Grèce, époque hellénistique · 200–175 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · n° de catalogue Ma 2369",
@@ -406,6 +407,7 @@ export const artworks = [
       },
       "en": {
         "heading": "Wind takes shape in the folds of marble",
+        "imageAlt": "Side view of the Winged Victory of Samothrace, with one wing spread and drapery swept back",
         "metaDescription": "The Winged Victory of Samothrace shows Nike on a ship’s prow. Its lifted folds suggest the force of the wind. The right wing is a plaster reconstruction.",
         "body": "The Winged Victory of Samothrace depicts Nike, goddess of victory, alighting on a ship’s prow. Fabric clings to her body while the lifted folds suggest the force of the wind. Discovered on Samothrace in 1863, this Greek sculpture dates to 200–175 BCE. The figure is carved in Parian marble; the ship is Lartos marble. The right wing is a plaster reconstruction.",
         "references": "Greece, Hellenistic period · 200–175 BCE · Parian marble · Musée du Louvre, Paris · catalogue no. Ma 2369",
@@ -433,6 +435,7 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "L’instant qui précède le lancer",
+        "imageAlt": "Discobole penché en avant, un bras tendu vers l’arrière avec le disque",
         "metaDescription": "Le Discobole saisit l’athlète juste avant le lancer. MOMOA présente la copie romaine en marbre et le bronze grec disparu, attribué à Myron, qui l’a inspirée.",
         "body": "Dans le Discobole, l’athlète retient son mouvement juste avant le lancer du disque. Cette copie romaine en marbre reprend un bronze grec aujourd’hui perdu, attribué à Myron au Ve siècle av. J.-C. Le torse se plie tandis que le bras décrit un large arc. La tête a été mal orientée lors d’une restauration : elle devrait se tourner vers le disque.",
         "references": "IIe siècle ap. J.-C. · marbre · British Museum, Londres · inv. 1805,0703.43",
@@ -451,6 +454,7 @@ export const artworks = [
       },
       "en": {
         "heading": "The moment before the throw",
+        "imageAlt": "Discobolus leaning forward with the discus held in an arm stretched behind him",
         "metaDescription": "The Discobolus captures the moment before the throw. MOMOA’s notice traces this Roman marble copy to a lost Greek bronze attributed to Myron.",
         "body": "In the Discobolus, the athlete pauses just before releasing his discus. This Roman marble copy follows a lost Greek bronze attributed to Myron in the fifth century BCE. His bent torso and sweeping arm hold the movement in balance. The head was incorrectly positioned during restoration: it should turn towards the discus.",
         "references": "2nd century CE · marble · British Museum, London · inv. 1805,0703.43",
@@ -486,6 +490,7 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "Un buste nu, un drapé noué aux hanches",
+        "imageAlt": "Vénus de Milo, les bras manquants et le drapé rassemblé sur les hanches",
         "metaDescription": "Découverte à Mélos en 1820, la Vénus de Milo est taillée dans le marbre de Paros. La notice MOMOA revient sur son drapé et l’identité incertaine de la déesse.",
         "body": "La Vénus de Milo, sculpture grecque découverte sur l’île de Mélos en 1820, montre une déesse au buste nu, le bas du corps enveloppé d’un drapé. Deux blocs de marbre de Paros s’assemblent au niveau des hanches. Généralement reconnue comme Aphrodite, elle pourrait aussi représenter Amphitrite. La disparition des bras et des attributs empêche de trancher avec certitude.",
         "references": "Grèce, époque hellénistique · 150–125 av. J.-C. · marbre de Paros · Musée du Louvre, Paris · n° de catalogue Ma 399",
@@ -495,6 +500,7 @@ export const artworks = [
       },
       "en": {
         "heading": "A bare torso above drapery gathered at the hips",
+        "imageAlt": "Venus de Milo, with missing arms and drapery gathered at the hips",
         "metaDescription": "Found on Melos in 1820, the Venus de Milo is carved in Parian marble. MOMOA’s notice looks at her drapery and why the goddess’s identity is still uncertain.",
         "body": "The Venus de Milo, a Greek sculpture discovered on the island of Melos in 1820, depicts a goddess with a bare torso and drapery around her lower body. Two blocks of Parian marble meet at the hips. Usually identified as Aphrodite, she may instead represent Amphitrite. The missing arms and attributes leave her identity uncertain.",
         "references": "Greece, Hellenistic period · 150–125 BCE · Parian marble · Musée du Louvre, Paris · catalogue no. Ma 399",
@@ -521,6 +527,7 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "Les Océanides entourent le Titan enchaîné",
+        "imageAlt": "Prométhée enchaîné, la tête rejetée en arrière, entouré des Océanides",
         "metaDescription": "Dans le groupe de marbre d’Eduard Müller, les Océanides entourent Prométhée enchaîné. La notice MOMOA retrace cette relecture du mythe grec au XIXe siècle.",
         "body": "Prométhée est enchaîné au rocher, entouré des Océanides. L’aigle et les liens rendent sa captivité visible, tandis que les figures qui l’entourent partagent sa douleur. Eduard Müller conçoit le groupe en 1868. Commandée en 1872, sa version monumentale en marbre est installée à la Nationalgalerie de Berlin en 1879. Il s’agit d’une création du XIXe siècle inspirée du mythe grec.",
         "references": "Eduard Müller · 1872–1879 · marbre · Alte Nationalgalerie, Berlin",
@@ -530,6 +537,7 @@ export const artworks = [
       },
       "en": {
         "heading": "The Oceanids gather around the chained Titan",
+        "imageAlt": "Prometheus in chains, his head tilted back, with the Oceanids gathered around him",
         "metaDescription": "In Eduard Müller’s marble group, the Oceanids gather around a chained Prometheus. MOMOA’s notice traces this nineteenth-century interpretation of Greek myth.",
         "body": "Prometheus is chained to a rock, surrounded by the Oceanids. The eagle and his bonds make his captivity visible, while the surrounding figures share his suffering. Eduard Müller designed the group in 1868. Commissioned in 1872, the monumental marble version was installed in Berlin’s Nationalgalerie in 1879. It is a nineteenth-century interpretation of Greek myth.",
         "references": "Eduard Müller · 1872–1879 · marble · Alte Nationalgalerie, Berlin",
@@ -556,20 +564,22 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "Un casque et une égide pour reconnaître Athéna",
+        "imageAlt": "Athéna de Perge, coiffée d’un casque à cimier, avec une égide sur la poitrine",
         "metaDescription": "Le casque et l’égide à tête de Gorgone identifient Athéna. La sculpture photographiée correspond à l’Athéna de Perge, conservée au musée d’Antalya.",
         "body": "Le casque et l’égide ornée d’une tête de Gorgone permettent de reconnaître Athéna. Sur sa poitrine, les écailles de cette protection contrastent avec les plis du vêtement rassemblé à la taille. La sculpture photographiée correspond à l’Athéna de Perge, conservée au musée d’Antalya. C’est une œuvre d’époque romaine représentant la déesse grecque.",
         "references": "Époque romaine · marbre · provenance : Perge · Musée d’Antalya, Türkiye",
-        "sourceLabel": "Vues de référence : Athéna de Perge →",
-        "sourceHref": "https://www.livius.org/pictures/turkey/perge/perge-south-baths/perge-south-baths-statue-of-athena/",
+        "sourceLabel": "Athéna de Perge (Wikimedia Commons) →",
+        "sourceHref": "https://commons.wikimedia.org/wiki/Category:Antalya_Museum_Athena",
         "creditLine": "Photo : Yusuf Dündar / Unsplash"
       },
       "en": {
         "heading": "Athena’s helmet and aegis identify the goddess",
+        "imageAlt": "Athena from Perge, wearing a crested helmet and an aegis across her chest",
         "metaDescription": "A helmet and an aegis with a Gorgon’s head identify Athena. The figure pictured matches the Roman-period Athena from Perge in Antalya Museum.",
         "body": "The helmet and aegis bearing a Gorgon’s head identify Athena. The scales of this protective garment contrast with the folds gathered at her waist. The photographed sculpture matches the Athena from Perge in Antalya Museum. It is a Roman-period work depicting the Greek goddess.",
         "references": "Roman period · marble · from Perge · Antalya Museum, Türkiye",
-        "sourceLabel": "Reference views: Athena from Perge →",
-        "sourceHref": "https://www.livius.org/pictures/turkey/perge/perge-south-baths/perge-south-baths-statue-of-athena/",
+        "sourceLabel": "Athena from Perge (Wikimedia Commons) →",
+        "sourceHref": "https://commons.wikimedia.org/wiki/Category:Antalya_Museum_Athena",
         "creditLine": "Photo: Yusuf Dündar / Unsplash"
       }
     }
@@ -591,6 +601,7 @@ export const artworks = [
     "notices": {
       "fr": {
         "heading": "Le bras levé",
+        "imageAlt": "Poséidon debout, le bras droit levé, un dauphin contre sa jambe",
         "metaDescription": "La statue hellénistique de Poséidon, découverte à Mélos, est taillée dans le marbre de Paros. MOMOA décrit son bras levé et le dauphin qui la soutient.",
         "body": "Le bras droit levé devait tenir un trident. Près de la jambe, un dauphin soutient la statue. Découvert à Mélos en 1877, ce Poséidon grec de l’époque hellénistique est taillé dans le marbre de Paros. Un manteau couvre ses hanches.",
         "references": "Grèce · époque hellénistique · 125–100 av. J.-C. · marbre de Paros · hauteur 2,35 m · Musée national archéologique d’Athènes, inv. 235",
@@ -601,6 +612,7 @@ export const artworks = [
       },
       "en": {
         "heading": "An arm raised",
+        "imageAlt": "Poseidon standing with his right arm raised and a dolphin beside his leg",
         "metaDescription": "Found on Melos, this Hellenistic statue of Poseidon is carved in Parian marble. MOMOA looks at the raised arm and the dolphin that supports the figure.",
         "body": "The raised right hand probably held a trident. A dolphin beside the leg supports the statue. Found on Melos in 1877, this Greek Hellenistic Poseidon is carved in Parian marble, with a cloak covering his hips.",
         "references": "Greece · Hellenistic period · 125–100 BCE · Parian marble · height 2.35 m · National Archaeological Museum, Athens, inv. 235",

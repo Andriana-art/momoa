@@ -135,6 +135,7 @@ button {
 }
 
 .skip-link:focus {
+  outline-offset: -3px;
   transform: none;
 }
 
@@ -274,8 +275,7 @@ button {
   position: absolute;
   inset: auto auto 0.375rem;
   width: 1.125rem;
-  height: 0.125rem;
-  background: currentColor;
+  border-block-end: 0.125rem solid currentColor;
   content: "";
 }
 
@@ -1545,10 +1545,11 @@ html:not(.js) .signup-form, .js .signup-unavailable {
   }
 }
 
-/* Pages d’erreur statiques. */
+/* Page d’erreur. */
 .page-error {
   --error-background: #0f172a;
   --error-accent: #38bdf8;
+  --focus: var(--error-accent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1560,20 +1561,20 @@ html:not(.js) .signup-form, .js .signup-unavailable {
   text-align: center;
 }
 
-.page-error h1, .page-error-legacy h1 {
+.page-error h1 {
   font-family: inherit;
   font-weight: bold;
   line-height: normal;
-}
-
-.page-error h1 {
   color: var(--error-accent);
   font-size: clamp(4rem, 20vw, 8rem);
 }
 
-.page-error p {
+.page-error h1 span, .page-error p {
+  display: block;
   margin: 12px 0 28px;
+  color: #e2e8f0;
   font-size: 1.1rem;
+  font-weight: normal;
 }
 
 .page-error a {
@@ -1584,37 +1585,4 @@ html:not(.js) .signup-form, .js .signup-unavailable {
   background: var(--error-accent);
   font-weight: 600;
   text-decoration: none;
-}
-
-.legacy-error, .page-error-legacy {
-  background: #f8f9fa;
-}
-
-.page-error-legacy {
-  margin: 8px;
-  padding: 50px;
-  color: #333;
-  font: 1rem/normal Arial, sans-serif;
-  text-align: center;
-}
-
-.page-error-legacy h1 {
-  margin: 0.67em 0;
-  color: #e74c3c;
-  font-size: 50px;
-}
-
-.page-error-legacy p {
-  margin: 1em 0;
-  font-size: 18px;
-}
-
-.page-error-legacy a {
-  color: #3498db;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.page-error-legacy a:hover {
-  text-decoration: underline;
 }

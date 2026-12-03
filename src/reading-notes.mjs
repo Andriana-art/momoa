@@ -131,7 +131,7 @@ export const artworkNotes = {
       {
         "heading": "From torso to arm",
         "paragraphs": [
-          "Follow the bend of the torso, then look along the arc of the arm. The torso gives you a way to read the position of the body. The arm lets you imagine the direction of the gesture. Look at how these two lines work together. They make the pose legible as a movement about to begin.",
+          "Follow the bend of the torso, then look along the arc of the arm. The torso gives you a way to read the position of the body. The arm lets you imagine the direction of the gesture. The other hand stays close to the bent knee, creating a tighter curve below the arc of the throwing arm. The line between the two hands cuts diagonally across the pose.",
           "Find the discus and pause at the hand. The discus is still part of the pose we see, while its path through the air is left to the imagination. That interval gives the gesture its meaning. Watching the athlete hold the movement helps us understand what he is about to do."
         ]
       },
