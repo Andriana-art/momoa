@@ -471,6 +471,10 @@ button {
   font: 500 1rem/1.4 var(--sans);
 }
 
+.footer-contact-note {
+  margin-block-end: 0.875rem;
+}
+
 .footer-contact {
   font-style: normal;
 }
